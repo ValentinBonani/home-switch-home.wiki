@@ -1,0 +1,12 @@
+11/5 - Nos juntamos personalmente para iniciar el proyecto, buscar y descargar un template tanto para la pagina como para el panel de administrador. Durante el transcurso del desarrollo fuimos modificando los templates a nuestro gusto. Quedamos en juntarnos o conectarnos a la brevedad para comenzar el desarrollo.
+
+12/5 - Nos juntamos personalmente para realizar el inicio de sesión de usuario y administrador junto con cerrar sesión. A su vez, desarrollamos el alta de la propiedad y organizamos para juntarnos el sábado siguiente para continuar.
+
+18/5 - Nos juntamos personalmente para desarrollar listado de propiedades, modificar y eliminar propiedades, listado de subastas activas y comenzamos el alta de subasta pero tuvimos dificultades al usar el modelo de base de datos no relacional, al querer usarlo igual que uno relacional. Nos planteamos conectarnos al día siguiente para seguir.
+
+19/5 - Nos conectamos a Discord y solucionamos las dificultades que teníamos así resolviendo el alta de la subasta. Nos propusimos conectarnos al día siguiente para continuar con el desarrollo.
+
+20/5 -  Nos conectamos vía Discord, ultimamos detalles y realizamos el cerrar subasta y decidimos terminar algunos detalles estéticos para el día siguiente.
+
+21/5 - Nos juntamos para terminar los detalles estéticos como agregar los logos de switch home y carteles de confirmación
+
