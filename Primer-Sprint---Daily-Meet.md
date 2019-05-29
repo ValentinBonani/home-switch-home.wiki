@@ -8,9 +8,11 @@
 
 20/5 -  Nos conectamos vía Discord, ultimamos detalles y realizamos el cerrar subasta y decidimos terminar algunos detalles estéticos para el día siguiente.
 
+
+
+21/5 - Nos juntamos para terminar los detalles estéticos como agregar los logos de switch home y carteles de confirmación
+
 21/5 - Luego del primer sprint, dejamos planteado en el grupo de wpp las cosas a modificar.
 
 29/5 - Nos conectamos vía Discord y discutimos las historias de usuario necesarias para el segundo sprint, las definimos y a su vez, realizamos las descripciones de las mismas.
-
-21/5 - Nos juntamos para terminar los detalles estéticos como agregar los logos de switch home y carteles de confirmación
 
