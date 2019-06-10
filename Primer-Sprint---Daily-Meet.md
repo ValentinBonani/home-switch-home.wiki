@@ -16,3 +16,4 @@
 
 29/5 - Nos conectamos vía Discord y discutimos las historias de usuario necesarias para el segundo sprint, las definimos y a su vez, realizamos las descripciones de las mismas.
 
+9/6 - Nos juntamos  y definimos el peso de cada Historia de Usuario. A su vez, arreglamos el error que teníamos de la subasta del sprint anterior e implementamos las historias de usuario Editar Perfil y Ver perfil. También dejamos encaminada el cambiar de estado.
