@@ -17,3 +17,9 @@
 29/5 - Nos conectamos vía Discord y discutimos las historias de usuario necesarias para el segundo sprint, las definimos y a su vez, realizamos las descripciones de las mismas.
 
 9/6 - Nos juntamos  y definimos el peso de cada Historia de Usuario. A su vez, arreglamos el error que teníamos de la subasta del sprint anterior e implementamos las historias de usuario Editar Perfil y Ver perfil. También dejamos casi lista el cambiar de estado.
+
+16/6 - Nos conectamos vía Discord y realizamos el filtrado de clientes y el cambiar de estado. Además. coordinamos para juntarnos al día siguiente.
+
+17/6 - Nos juntamos  y realizamos el ver detalle de cliente, filtrado de propiedades con un rango máximo de dos meses, usuario anónimo, corregimos que no se pueda eliminar la propiedad en caso que tenga alguna subasta o reserva activa.
+
+18/6 - Corregimos algunos detalles de las descripciones de las historias de usuario y el DTE. 
