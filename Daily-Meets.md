@@ -23,3 +23,6 @@
 17/6 - Nos juntamos  y realizamos el ver detalle de cliente, filtrado de propiedades con un rango máximo de dos meses, usuario anónimo, corregimos que no se pueda eliminar la propiedad en caso que tenga alguna subasta o reserva activa.
 
 18/6 - Corregimos algunos detalles de las descripciones de las historias de usuario y el DTE. 
+
+
+30/6 - Organizamos las historia de usuarios para el tercer sprint y puntuamos las próximas historias de usuario a completar
