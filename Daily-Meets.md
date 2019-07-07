@@ -8,6 +8,8 @@
 
 20/5 -  Nos conectamos vía Discord, ultimamos detalles y realizamos el cerrar subasta y decidimos terminar algunos detalles estéticos para el día siguiente.
 
+7/7 - Nos juntamos a desarrollar las historias de usuario relacionadas a la reserva directa y las HU de hotsale
+
 
 
 21/5 - Nos juntamos para terminar los detalles estéticos como agregar los logos de switch home y carteles de confirmación
