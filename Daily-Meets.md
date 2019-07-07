@@ -8,10 +8,6 @@
 
 20/5 -  Nos conectamos vía Discord, ultimamos detalles y realizamos el cerrar subasta y decidimos terminar algunos detalles estéticos para el día siguiente.
 
-7/7 - Nos juntamos a desarrollar las historias de usuario relacionadas a la reserva directa y las HU de hotsale
-
-
-
 21/5 - Nos juntamos para terminar los detalles estéticos como agregar los logos de switch home y carteles de confirmación
 
 21/5 - Luego del primer sprint, dejamos planteado en el grupo de wpp las cosas a modificar.
@@ -26,5 +22,6 @@
 
 18/6 - Corregimos algunos detalles de las descripciones de las historias de usuario y el DTE. 
 
-
 30/6 - Organizamos las historia de usuarios para el tercer sprint y puntuamos las próximas historias de usuario a completar
+
+7/7 - Nos juntamos a desarrollar las historias de usuario relacionadas a la reserva directa y pensar como realizar el historial del usuario
