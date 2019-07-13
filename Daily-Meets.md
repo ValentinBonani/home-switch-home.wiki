@@ -25,3 +25,7 @@
 30/6 - Organizamos las historia de usuarios para el tercer sprint y puntuamos las próximas historias de usuario a completar
 
 7/7 - Nos juntamos a desarrollar las historias de usuario relacionadas a la reserva directa y pensar como realizar el historial del usuario
+
+8/7 - Realizamos gran parte de la historia de "ver historial"
+
+13/7 - Terminamos todas las HU de Hotsale de parte del administrador
